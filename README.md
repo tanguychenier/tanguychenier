@@ -1,4 +1,6 @@
-# Welcome 👋
+<h1 align="center">Welcome 👋</h1>
+
+<div align="center">
 
 *Software engineer building web, mobile and video game experiences, and sharing free, open knowledge.*
 
@@ -10,6 +12,8 @@
 [![Duolingo Badge](https://img.shields.io/badge/-Duolingo-867200?style=for-the-badge&logo=duolingo&logoColor=white&link=https://www.duolingo.com/profile/tchenier)](https://www.duolingo.com/profile/tchenier)
 [![CodinGame Badge](https://img.shields.io/badge/-CodinGame-F2BB13?style=for-the-badge&logo=codingame&logoColor=333&link=https://www.codingame.com/profile/d5842eb87b153161f1b8337cf24beae70223971)](https://www.codingame.com/profile/d5842eb87b153161f1b8337cf24beae70223971)
 [![Tansoftware OS Badge](https://img.shields.io/badge/-Tansoftware%20OS-0A66C2?style=for-the-badge&logo=linux&logoColor=white&link=https://www.tansoftware.com/os)](https://www.tansoftware.com/os)
+
+</div>
 
 ## 🎮 My Indie Game, in Development
 
@@ -45,31 +49,74 @@ Halfway between a Metroid with a semi-open world and a Dune whose volumes are to
 
 I build tailored web apps, mobile apps and video games. Here is my toolbox:
 
-**Main stack**<br>
+<table align="center">
+<tr>
+<th scope="row" align="left" valign="top" width="25%">Main stack</th>
+<td align="left" valign="top">
+
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-347F5D?style=flat-square&logo=vuedotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 
-**Front-end**<br>
+</td>
+</tr>
+<tr>
+<th scope="row" align="left" valign="top" width="25%">Front-end</th>
+<td align="left" valign="top">
+
 ![Vue.js](https://img.shields.io/badge/Vue.js-347F5D?style=flat-square&logo=vuedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Nuxt](https://img.shields.io/badge/Nuxt-00844E?style=flat-square&logo=nuxtdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 
-**Back-end**<br>
+</td>
+</tr>
+<tr>
+<th scope="row" align="left" valign="top" width="25%">Back-end</th>
+<td align="left" valign="top">
+
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-4D7F2D?style=flat-square&logo=spring&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-DE271C?style=flat-square&logo=laravel&logoColor=white)
 
-**Mobile**<br>
+</td>
+</tr>
+<tr>
+<th scope="row" align="left" valign="top" width="25%">Mobile</th>
+<td align="left" valign="top">
+
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Ionic](https://img.shields.io/badge/Ionic-306EDB?style=flat-square&logo=ionic&logoColor=white) ![Xamarin](https://img.shields.io/badge/Xamarin-2978AD?style=flat-square&logo=xamarin&logoColor=white)
 
-**Databases**<br>
+</td>
+</tr>
+<tr>
+<th scope="row" align="left" valign="top" width="25%">Databases</th>
+<td align="left" valign="top">
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-388039?style=flat-square&logo=mongodb&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 
-**DevOps & CI**<br>
+</td>
+</tr>
+<tr>
+<th scope="row" align="left" valign="top" width="25%">DevOps & CI</th>
+<td align="left" valign="top">
+
 ![Docker](https://img.shields.io/badge/Docker-1C76BB?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo_CD-AE5A38?style=flat-square&logo=argo&logoColor=white) ![Kaniko](https://img.shields.io/badge/Kaniko-9F6515?style=flat-square&logo=kaniko&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-BD521C?style=flat-square&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1B71D4?style=flat-square&logo=githubactions&logoColor=white)
 
-**Cloud & Hosting**<br>
+</td>
+</tr>
+<tr>
+<th scope="row" align="left" valign="top" width="25%">Cloud & Hosting</th>
+<td align="left" valign="top">
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-3770CD?style=flat-square&logo=googlecloud&logoColor=white) ![OVH](https://img.shields.io/badge/OVH-123F6D?style=flat-square&logo=ovh&logoColor=white) ![Kinsta](https://img.shields.io/badge/Kinsta-5333ED?style=flat-square&logo=kinsta&logoColor=white)
 
-**Video game**<br>
+</td>
+</tr>
+<tr>
+<th scope="row" align="left" valign="top" width="25%">Video game</th>
+<td align="left" valign="top">
+
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white) ![MonoGame](https://img.shields.io/badge/MonoGame-D53700?style=flat-square&logo=monogame&logoColor=white) ![Love2D](https://img.shields.io/badge/Love2D-C43E81?style=flat-square&logo=love&logoColor=white)
 
-> The flag on each item below shows its language: 🇬🇧 English, 🇫🇷 French.
+</td>
+</tr>
+</table>
+
+> Flags indicate language where shown. 🇬🇧 English · 🇫🇷 French.
 
 <!-- videos:debut -->
 
@@ -79,23 +126,36 @@ Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per s
 
 🎮 **All the games are playable in the browser on the website, https://tanguychenier.github.io/live-coding/**
 
-### 🇬🇧 [Demon form, first test, a new scene from my indie game in pure C with no engine (work in progress)](https://www.youtube.com/watch?v=bndTJK5lRyk)
+<table align="center">
+<tr>
+<td colspan="2" align="center" valign="top">
 
-[<img src="https://i.ytimg.com/vi/bndTJK5lRyk/hqdefault.jpg" alt="Demon form, first test, a new scene from my indie game in pure C with no engine (work in progress)" width="216">](https://www.youtube.com/watch?v=bndTJK5lRyk)
+[<img src="https://i.ytimg.com/vi/bndTJK5lRyk/hqdefault.jpg" alt="Demon form, first test, a new scene from my indie game in pure C with no engine (work in progress)" width="320">](https://www.youtube.com/watch?v=bndTJK5lRyk)
 
+[**Demon form, first test, a new scene from my indie game in pure C with no engine (work in progress)**](https://www.youtube.com/watch?v=bndTJK5lRyk)<br>
 [Source](https://github.com/tanguychenier/live-coding)
 
-### 🇬🇧 [A new scene from my indie game, part 2, written in pure C with no engine (work in progress)](https://www.youtube.com/watch?v=PoFJE2P1fvk)
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
 
-[<img src="https://i.ytimg.com/vi/PoFJE2P1fvk/hqdefault.jpg" alt="A new scene from my indie game, part 2, written in pure C with no engine (work in progress)" width="216">](https://www.youtube.com/watch?v=PoFJE2P1fvk)
+[<img src="https://i.ytimg.com/vi/PoFJE2P1fvk/hqdefault.jpg" alt="A new scene from my indie game, part 2, written in pure C with no engine (work in progress)" width="256">](https://www.youtube.com/watch?v=PoFJE2P1fvk)
 
+[**A new scene from my indie game, part 2, written in pure C with no engine (work in progress)**](https://www.youtube.com/watch?v=PoFJE2P1fvk)<br>
 [Source](https://github.com/tanguychenier/live-coding)
 
-### 🇬🇧 [A new scene from my indie game, part 2 (work in progress)](https://www.youtube.com/watch?v=VdAMHg2n7rA)
+</td>
+<td width="50%" align="center" valign="top">
 
-[<img src="https://i.ytimg.com/vi/VdAMHg2n7rA/hqdefault.jpg" alt="A new scene from my indie game, part 2 (work in progress)" width="216">](https://www.youtube.com/watch?v=VdAMHg2n7rA)
+[<img src="https://i.ytimg.com/vi/VdAMHg2n7rA/hqdefault.jpg" alt="A new scene from my indie game, part 2 (work in progress)" width="256">](https://www.youtube.com/watch?v=VdAMHg2n7rA)
 
+[**A new scene from my indie game, part 2 (work in progress)**](https://www.youtube.com/watch?v=VdAMHg2n7rA)<br>
 [Source](https://github.com/tanguychenier/live-coding)
+
+</td>
+</tr>
+</table>
 
 <!-- videos:fin -->
 
@@ -105,11 +165,44 @@ Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per s
 
 ## 🚀 Latest Projects
 
-- 🇬🇧 **[Vulnerability Hunter for Next.js](https://github.com/tanguychenier/vulnerability-hunter-next)** — Hunts vulnerabilities in a Next.js app and reports a finding only once an HTTP request has reproduced it. Accepted findings become a baseline, so it can fail a build. SARIF · GitHub Action.
-- 🇬🇧 **[Vulnerability Hunter for Symfony](https://github.com/tanguychenier/vulnerability-hunter-symfony)** — Hunts vulnerabilities in a Symfony app and reports a finding only once an HTTP request has reproduced it. Accepted findings become a baseline, so it can fail a build. SARIF · GitHub Action.
-- 🇬🇧 **[purgo](https://github.com/tanguychenier/purgo)** — Rust CDR engine that rebuilds untrusted files into safe ones instead of scanning them.
-- 🇬🇧 **[statflow](https://github.com/tanguychenier/statflow)** — Privacy-first, cookieless web and product analytics. Symfony · Vue 3 · ClickHouse.
-- 🇬🇧 **[Greffier](https://github.com/tanguychenier/greffier)** — Records a meeting, transcribes it, identifies who's speaking, and drafts the minutes. 100% local speech-to-text and speaker diarization.
+<table align="center">
+<tr>
+<td width="50%" align="left" valign="top">
+
+🇬🇧 **[Vulnerability Hunter for Next.js](https://github.com/tanguychenier/vulnerability-hunter-next)**<br>
+Hunts vulnerabilities in a Next.js app and reports a finding only once an HTTP request has reproduced it. Accepted findings become a baseline, so it can fail a build. SARIF · GitHub Action.
+
+</td>
+<td width="50%" align="left" valign="top">
+
+🇬🇧 **[Vulnerability Hunter for Symfony](https://github.com/tanguychenier/vulnerability-hunter-symfony)**<br>
+Hunts vulnerabilities in a Symfony app and reports a finding only once an HTTP request has reproduced it. Accepted findings become a baseline, so it can fail a build. SARIF · GitHub Action.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="left" valign="top">
+
+🇬🇧 **[purgo](https://github.com/tanguychenier/purgo)**<br>
+Rust CDR engine that rebuilds untrusted files into safe ones instead of scanning them.
+
+</td>
+<td width="50%" align="left" valign="top">
+
+🇬🇧 **[statflow](https://github.com/tanguychenier/statflow)**<br>
+Privacy-first, cookieless web and product analytics. Symfony · Vue 3 · ClickHouse.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left" valign="top">
+
+🇬🇧 **[Greffier](https://github.com/tanguychenier/greffier)**<br>
+Records a meeting, transcribes it, identifies who's speaking, and drafts the minutes. 100% local speech-to-text and speaker diarization.
+
+</td>
+</tr>
+</table>
 
 ## 🛠️ Latest Tools
 
@@ -122,15 +215,72 @@ Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per s
 > [!NOTE]
 > Originally authored under the [Tan-Software](https://www.tansoftware.com) organisation, these courses are now rehosted here on my personal account, free, open and MIT-licensed.
 
-- 🇫🇷 **[Mathematics for Machine Learning](https://github.com/tanguychenier/Mathematiques-pour-le-Machine-Learning)** — The maths behind ML, built from scratch.
-- 🇫🇷 **[Software Craftsmanship](https://github.com/tanguychenier/Guide-de-Progression-vers-le-Software-Craftsmanship)** — A progression guide toward craftsmanship.
-- 🇫🇷 **[Maths for Video Game Programming](https://github.com/tanguychenier/Mathematiques-pour-la-programmation-de-jeux-video)** — Vectors, matrices, physics and rendering maths.
-- 🇫🇷 **[Domain Driven Design](https://github.com/tanguychenier/domain-driven-design)** — Modelling software around the business domain.
-- 🇫🇷 **[Hexagonal Architecture](https://github.com/tanguychenier/architecture-hexagonale)** — Ports and adapters: isolating the domain.
-- 🇫🇷 **[Git Best Practices](https://github.com/tanguychenier/bonnes-pratiques-git)** — Clean history, branching, collaboration.
-- 🇫🇷 **[Clean Code](https://github.com/tanguychenier/clean-code)** — Readable, intention-revealing code.
-- 🇫🇷 **[How Compilers Work](https://github.com/tanguychenier/fonctionnement-compilateur)** — From source code to a running program.
-- 🇫🇷 **[SOLID Principles](https://github.com/tanguychenier/les-principes-solid)** — The five object-oriented design principles.
+<table align="center">
+<tr>
+<td width="50%" align="left" valign="top">
+
+🇫🇷 **[Mathematics for Machine Learning](https://github.com/tanguychenier/Mathematiques-pour-le-Machine-Learning)**<br>
+The maths behind ML, built from scratch.
+
+</td>
+<td width="50%" align="left" valign="top">
+
+🇫🇷 **[Software Crafts&shy;manship](https://github.com/tanguychenier/Guide-de-Progression-vers-le-Software-Craftsmanship)**<br>
+A progression guide toward crafts&shy;manship.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="left" valign="top">
+
+🇫🇷 **[Maths for Video Game Programming](https://github.com/tanguychenier/Mathematiques-pour-la-programmation-de-jeux-video)**<br>
+Vectors, matrices, physics and rendering maths.
+
+</td>
+<td width="50%" align="left" valign="top">
+
+🇫🇷 **[Domain Driven Design](https://github.com/tanguychenier/domain-driven-design)**<br>
+Modelling software around the business domain.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="left" valign="top">
+
+🇫🇷 **[Hexagonal Architecture](https://github.com/tanguychenier/architecture-hexagonale)**<br>
+Ports and adapters: isolating the domain.
+
+</td>
+<td width="50%" align="left" valign="top">
+
+🇫🇷 **[Git Best Practices](https://github.com/tanguychenier/bonnes-pratiques-git)**<br>
+Clean history, branching, collaboration.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="left" valign="top">
+
+🇫🇷 **[Clean Code](https://github.com/tanguychenier/clean-code)**<br>
+Readable, intention-revealing code.
+
+</td>
+<td width="50%" align="left" valign="top">
+
+🇫🇷 **[How Compilers Work](https://github.com/tanguychenier/fonctionnement-compilateur)**<br>
+From source code to a running program.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left" valign="top">
+
+🇫🇷 **[SOLID Principles](https://github.com/tanguychenier/les-principes-solid)**<br>
+The five object-oriented design principles.
+
+</td>
+</tr>
+</table>
 
 > [!TIP]
 > This section is updated regularly with my most recent work. I'm always open to collaboration, feel free to connect.

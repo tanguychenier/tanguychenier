@@ -55,27 +55,34 @@ def dernieres(brut):
 
 def bloc(videos, resumes, jeux):
     cartes = []
-    for v in videos:
-        # LE TITRE, LA SOURCE ET LE JEU, rien d'autre : c'est la regle qu'il a
-        # posee. Les cartes portaient un resume pour l'une et rien pour l'autre.
-        # Le lien du jeu mene a la page du jeu lui-meme, pas a l'accueil du site.
-        r = f"[Source]({resumes.get(v['id']) or CODE})"
-        if jeux.get(v["id"]):
-            r += f" · [Play in the browser]({jeux[v['id']]})"
+    for index, v in enumerate(videos):
         titre = v["titre"]
         url = f"https://www.youtube.com/watch?v={v['id']}"
         miniature = f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg"
-        cartes.append(f"""### 🇬🇧 [{titre}]({url})
+        liens = f"[Source]({resumes.get(v['id']) or CODE})"
+        if jeux.get(v["id"]):
+            liens += f" · [Play in the browser]({jeux[v['id']]})"
+        pleine_largeur = index == 0 or len(videos) == 2
+        taille_cellule = 'colspan="2"' if pleine_largeur else 'width="50%"'
+        largeur_image = "320" if pleine_largeur else "256"
+        cartes.append(f"""<td {taille_cellule} align="center" valign="top">
 
-[<img src="{miniature}" alt="{escape(titre)}" width="216">]({url})
+[<img src="{miniature}" alt="{escape(titre)}" width="{largeur_image}">]({url})
 
-{r}""")
+[**{titre}**]({url})<br>
+{liens}
+
+</td>""")
     intro = (f"{DEBUT}\n\n## 🎬 Latest Videos\n\n"
-            "Live coding on [my channel](https://www.youtube.com/@tanguy_tec), "
-            "one game per stream, written from an empty file.\n\n"
-            "🎮 **All the games are playable in the browser on the website, "
-            "https://tanguychenier.github.io/live-coding/**\n\n")
-    return intro + "\n\n".join(cartes) + f"\n\n{FIN}"
+             "Live coding on [my channel](https://www.youtube.com/@tanguy_tec), "
+             "one game per stream, written from an empty file.\n\n"
+             "🎮 **All the games are playable in the browser on the website, "
+             "https://tanguychenier.github.io/live-coding/**\n\n")
+    lignes = [
+        "<tr>\n" + "\n".join(rangee) + "\n</tr>"
+        for rangee in (cartes[:1], cartes[1:]) if rangee
+    ]
+    return intro + '<table align="center">\n' + "\n".join(lignes) + f"\n</table>\n\n{FIN}"
 
 
 def main():
