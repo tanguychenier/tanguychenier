@@ -3,16 +3,16 @@
 
 Le flux RSS de YouTube donne les quinze dernieres videos sans cle d'API et sans
 quota : c'est ce qu'il faut pour une action qui tourne tous les jours. Les
-resumes, eux, sont ecrits a la main et vivent dans `.github/resumes.json` ;
-une video sans resume affiche simplement son titre.
+liens de source et de jeu sont renseignes par video dans `.github/resumes.json`
+et `.github/jeux.json`.
 """
 import json, os, re, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 
 CHAINE = "UCA0_E4hwxpnmqM-w6wwbTDw"
-CODE = "https://github.com/tanguychenier/live-coding"
 FLUX = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHAINE}"
 COMBIEN = 3
+VIDEOS_JEU_COMMERCIAL = {"bndTJK5lRyk", "PoFJE2P1fvk", "VdAMHg2n7rA"}
 DEBUT, FIN = "<!-- videos:debut -->", "<!-- videos:fin -->"
 ICI = os.path.dirname(os.path.abspath(__file__))
 # Depuis une machine d'integration, YouTube repond 404 au flux quand la requete
@@ -52,30 +52,27 @@ def dernieres(brut):
     return videos
 
 
-def bloc(videos, resumes, jeux):
+def bloc(videos, sources, jeux):
     largeur = 100 // max(1, len(videos))
     cases = []
     for v in videos:
-        # LE TITRE, LA SOURCE ET LE JEU, rien d'autre : c'est la regle qu'il a
-        # posee. Les cartes portaient un resume pour l'une et rien pour l'autre.
-        # Le lien du jeu mene a la page du jeu lui-meme, pas a l'accueil du site.
-        r = f"[Source]({resumes.get(v['id']) or CODE})"
-        if jeux.get(v["id"]):
-            r += f" · [Play in the browser]({jeux[v['id']]})"
+        video_id = v["id"]
+        details = []
+        if video_id in VIDEOS_JEU_COMMERCIAL:
+            details.append("Commercial game development")
+        if source := sources.get(video_id):
+            details.append(f"[Source]({source})")
+        if jeu := jeux.get(video_id):
+            details.append(f"[Play in the browser]({jeu})")
+        pied = "\n\n" + " · ".join(details) if details else ""
         cases.append(f"""<td width="{largeur}%" valign="top">
 
 [![{v['titre']}](https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg)](https://www.youtube.com/watch?v={v['id']})
 
-[**{v['titre']}**](https://www.youtube.com/watch?v={v['id']})
-
-{r}
+[**{v['titre']}**](https://www.youtube.com/watch?v={v['id']}){pied}
 
 </td>""")
     return (f'{DEBUT}\n\n## <img src="./assets/icons/clapperboard.svg" alt="" width="21" height="21" align="absmiddle"> Latest Videos\n\n'
-            "Live coding on [my channel](https://www.youtube.com/@tanguy_tec), "
-            "one game per stream, written from an empty file.\n\n"
-            '<img src="./assets/icons/gamepad.svg" alt="" width="17" height="17" align="absmiddle"> **All the games are playable in the browser on the website, '
-            "https://tanguychenier.github.io/live-coding/**\n\n"
             "<table>\n<tr>\n" + "\n".join(cases) + "\n</tr>\n</table>\n\n" + FIN)
 
 
@@ -84,10 +81,10 @@ def main():
     texte = open(chemin, encoding="utf-8").read()
     if DEBUT not in texte or FIN not in texte:
         raise SystemExit("les reperes videos:debut / videos:fin ont disparu du README")
-    resumes = {}
+    sources = {}
     f = os.path.join(ICI, "resumes.json")
     if os.path.exists(f):
-        resumes = json.load(open(f, encoding="utf-8"))
+        sources = json.load(open(f, encoding="utf-8"))
     # la page ou le jeu de chaque direct se joue dans le navigateur
     jeux = {}
     f = os.path.join(ICI, "jeux.json")
@@ -100,7 +97,7 @@ def main():
     videos = dernieres(brut)
     if not videos:
         raise SystemExit("le flux de la chaine n'a rien rendu")
-    neuf = re.sub(re.escape(DEBUT) + ".*?" + re.escape(FIN), lambda _: bloc(videos, resumes, jeux),
+    neuf = re.sub(re.escape(DEBUT) + ".*?" + re.escape(FIN), lambda _: bloc(videos, sources, jeux),
                   texte, flags=re.S)
     open(chemin, "w", encoding="utf-8").write(neuf)
     print("section ecrite :", ", ".join(v["titre"][:40] for v in videos))

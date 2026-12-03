@@ -21,7 +21,7 @@
 
 <div align="center">
 
-*A game written in pure C, with no framework and no game engine. The music, the sound effects, the scenery and the characters are all made in code.*
+*A commercial game written in pure C, with no framework and no game engine. The music, the sound effects, the scenery and the characters are all made in code.*
 
 <table>
 <tr>
@@ -51,10 +51,6 @@ Halfway between a Metroid with a semi-open world and a Dune whose volumes are to
 
 ## <img src="./assets/icons/clapperboard.svg" alt="" width="21" height="21" align="absmiddle"> Latest Videos
 
-Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per stream, written from an empty file.
-
-<img src="./assets/icons/gamepad.svg" alt="" width="17" height="17" align="absmiddle"> **All the games are playable in the browser on the website, https://tanguychenier.github.io/live-coding/**
-
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -63,7 +59,7 @@ Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per s
 
 [**Demon form, first test, a new scene from my indie game in pure C with no engine (work in progress)**](https://www.youtube.com/watch?v=bndTJK5lRyk)
 
-[Source](https://github.com/tanguychenier/live-coding)
+Commercial game development
 
 </td>
 <td width="33%" valign="top">
@@ -72,7 +68,7 @@ Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per s
 
 [**A new scene from my indie game, part 2, written in pure C with no engine (work in progress)**](https://www.youtube.com/watch?v=PoFJE2P1fvk)
 
-[Source](https://github.com/tanguychenier/live-coding)
+Commercial game development
 
 </td>
 <td width="33%" valign="top">
@@ -81,13 +77,17 @@ Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per s
 
 [**A new scene from my indie game, part 2 (work in progress)**](https://www.youtube.com/watch?v=VdAMHg2n7rA)
 
-[Source](https://github.com/tanguychenier/live-coding)
+Commercial game development
 
 </td>
 </tr>
 </table>
 
 <!-- videos:fin -->
+
+## <img src="./assets/icons/gamepad.svg" alt="" width="21" height="21" align="absmiddle"> Live Coding
+
+[Play the live-coding games in your browser](https://tanguychenier.github.io/live-coding/) · [Source code](https://github.com/tanguychenier/live-coding)
 
 > **EN** English · **FR** French
 
