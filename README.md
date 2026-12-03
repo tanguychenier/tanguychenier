@@ -1,4 +1,4 @@
-# <img src="./assets/icons/welcome.svg" alt="" width="28" height="28" align="middle"> Welcome
+# <img src="./assets/icons/welcome.svg" alt="" width="28" height="28" align="absmiddle"> Welcome
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 **Independent developer working directly with end clients, open to new projects.**
 
-[<img src="./assets/icons/globe.svg" alt="" width="16" height="16" align="middle"> tanguychenier.github.io](https://tanguychenier.github.io/) &nbsp;·&nbsp; [<img src="./assets/icons/briefcase.svg" alt="" width="16" height="16" align="middle"> Get in touch on LinkedIn](https://www.linkedin.com/in/tanguy-chenier/)
+[<img src="./assets/icons/globe.svg" alt="" width="16" height="16" align="absmiddle"> tanguychenier.github.io](https://tanguychenier.github.io/) &nbsp;·&nbsp; [<img src="./assets/icons/briefcase.svg" alt="" width="16" height="16" align="absmiddle"> Get in touch on LinkedIn](https://www.linkedin.com/in/tanguy-chenier/)
 
 [![Khanacademy Badge](https://img.shields.io/badge/-Khan_Academy-0E8266?style=for-the-badge&logo=khanacademy&logoColor=white&link=https://fr.khanacademy.org/profile/tanguychenier)](https://fr.khanacademy.org/profile/tanguychenier)
 [![Duolingo Badge](https://img.shields.io/badge/-Duolingo-867200?style=for-the-badge&logo=duolingo&logoColor=white&link=https://www.duolingo.com/profile/tchenier)](https://www.duolingo.com/profile/tchenier)
@@ -17,7 +17,7 @@
 
 [Indie game](#-my-indie-game-in-development) · [Videos](#-latest-videos) · [Projects](#-latest-projects) · [Tools](#-latest-tools) · [Courses](#-courses--summaries)
 
-## <img src="./assets/icons/gamepad.svg" alt="" width="21" height="21" align="middle"> My Indie Game, in Development
+## <img src="./assets/icons/gamepad.svg" alt="" width="21" height="21" align="absmiddle"> My Indie Game, in Development
 
 <div align="center">
 
@@ -49,11 +49,11 @@ Halfway between a Metroid with a semi-open world and a Dune whose volumes are to
 
 <!-- videos:debut -->
 
-## <img src="./assets/icons/clapperboard.svg" alt="" width="21" height="21" align="middle"> Latest Videos
+## <img src="./assets/icons/clapperboard.svg" alt="" width="21" height="21" align="absmiddle"> Latest Videos
 
 Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per stream, written from an empty file.
 
-<img src="./assets/icons/gamepad.svg" alt="" width="17" height="17" align="middle"> **All the games are playable in the browser on the website, https://tanguychenier.github.io/live-coding/**
+<img src="./assets/icons/gamepad.svg" alt="" width="17" height="17" align="absmiddle"> **All the games are playable in the browser on the website, https://tanguychenier.github.io/live-coding/**
 
 <table>
 <tr>
@@ -89,50 +89,59 @@ Live coding on [my channel](https://www.youtube.com/@tanguy_tec), one game per s
 
 <!-- videos:fin -->
 
-> <img src="./assets/icons/en.svg" alt="English" width="24" height="16" align="middle"> English-language resources · <img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> French-language resources.
+> **EN** English · **FR** French
 
-## <img src="./assets/icons/projects.svg" alt="" width="21" height="21" align="middle"> Latest Projects
+## <img src="./assets/icons/projects.svg" alt="" width="21" height="21" align="absmiddle"> Latest Projects
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top">
 
-**[<img src="./assets/icons/en.svg" alt="English" width="24" height="16" align="middle"> Vulnerability Hunter for Next.js](https://github.com/tanguychenier/vulnerability-hunter-next)**<br>
+EN · **[Vulnerability Hunter for Next.js](https://github.com/tanguychenier/vulnerability-hunter-next)**
+
 Hunts vulnerabilities in a Next.js app and reports a finding only once an HTTP request has reproduced it. Accepted findings become a baseline, so it can fail a build. SARIF · GitHub Action.
 
 </td>
-<td valign="top" width="50%">
+</tr>
+<tr>
+<td valign="top">
 
-**[<img src="./assets/icons/en.svg" alt="English" width="24" height="16" align="middle"> Vulnerability Hunter for Symfony](https://github.com/tanguychenier/vulnerability-hunter-symfony)**<br>
+EN · **[Vulnerability Hunter for Symfony](https://github.com/tanguychenier/vulnerability-hunter-symfony)**
+
 Hunts vulnerabilities in a Symfony app and reports a finding only once an HTTP request has reproduced it. Accepted findings become a baseline, so it can fail a build. SARIF · GitHub Action.
 
 </td>
 </tr>
 <tr>
-<td valign="top" width="50%">
+<td valign="top">
 
-**[<img src="./assets/icons/en.svg" alt="English" width="24" height="16" align="middle"> purgo](https://github.com/tanguychenier/purgo)**<br>
+EN · **[purgo](https://github.com/tanguychenier/purgo)**
+
 Rust CDR engine that rebuilds untrusted files into safe ones instead of scanning them.
 
 </td>
-<td valign="top" width="50%">
+</tr>
+<tr>
+<td valign="top">
 
-**[<img src="./assets/icons/en.svg" alt="English" width="24" height="16" align="middle"> statflow](https://github.com/tanguychenier/statflow)**<br>
+EN · **[statflow](https://github.com/tanguychenier/statflow)**
+
 Privacy-first, cookieless web and product analytics. Symfony · Vue 3 · ClickHouse.
 
 </td>
 </tr>
 <tr>
-<td valign="top" colspan="2">
+<td valign="top">
 
-**[<img src="./assets/icons/en.svg" alt="English" width="24" height="16" align="middle"> Greffier](https://github.com/tanguychenier/greffier)**<br>
+EN · **[Greffier](https://github.com/tanguychenier/greffier)**
+
 Records a meeting, transcribes it, identifies who's speaking, and drafts the minutes. 100% local speech-to-text and speaker diarization.
 
 </td>
 </tr>
 </table>
 
-## <img src="./assets/icons/toolbox.svg" alt="" width="21" height="21" align="middle"> What I Do
+## <img src="./assets/icons/toolbox.svg" alt="" width="21" height="21" align="absmiddle"> What I Do
 
 I build tailored web apps, mobile apps and video games. Here is my toolbox:
 
@@ -203,17 +212,17 @@ I build tailored web apps, mobile apps and video games. Here is my toolbox:
 </tr>
 </table>
 
-## <img src="./assets/icons/tools.svg" alt="" width="21" height="21" align="middle"> Latest Tools
+## <img src="./assets/icons/tools.svg" alt="" width="21" height="21" align="absmiddle"> Latest Tools
 
-[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> macOS-style trackpad gestures on Ubuntu](https://github.com/tanguychenier/gestes-macos-sur-ubuntu): the three-finger swipes GNOME reserves for Wayland, brought back to an X11 session with Touchégg — plus a 3D cube workspace switch, the keyboard-shortcut map and an installer, uninstaller and diagnostic script. Guide, configuration and scripts, in French.
+FR · [macOS-style trackpad gestures on Ubuntu](https://github.com/tanguychenier/gestes-macos-sur-ubuntu): the three-finger swipes GNOME reserves for Wayland, brought back to an X11 session with Touchégg — plus a 3D cube workspace switch, the keyboard-shortcut map and an installer, uninstaller and diagnostic script. Guide, configuration and scripts, in French.
 
-[<img src="./assets/icons/en.svg" alt="English" width="24" height="16" align="middle"> Open Notebook + Ollama, turn-key Docker stack](https://github.com/tanguychenier/opennotebook-ollama-ready): clone, run one script, get a fully local NotebookLM alternative with chat, embeddings, TTS and STT auto-configured. Cross-platform, zero clicks in Settings.
+EN · [Open Notebook + Ollama, turn-key Docker stack](https://github.com/tanguychenier/opennotebook-ollama-ready): clone, run one script, get a fully local NotebookLM alternative with chat, embeddings, TTS and STT auto-configured. Cross-platform, zero clicks in Settings.
 
-## <img src="./assets/icons/article.svg" alt="" width="21" height="21" align="middle"> Latest Article
+## <img src="./assets/icons/article.svg" alt="" width="21" height="21" align="absmiddle"> Latest Article
 
-[<img src="./assets/icons/en.svg" alt="English" width="24" height="16" align="middle"> Get the ChatGPT equivalent in less than 5 minutes with Ollama and Open WebUI](https://dev.to/tanguy_chenier/get-chatgpt-equivalent-in-under-5-minutes-with-ollama-open-webui-271e)
+EN · [Get the ChatGPT equivalent in less than 5 minutes with Ollama and Open WebUI](https://dev.to/tanguy_chenier/get-chatgpt-equivalent-in-under-5-minutes-with-ollama-open-webui-271e)
 
-## <img src="./assets/icons/courses.svg" alt="" width="21" height="21" align="middle"> Courses & Summaries
+## <img src="./assets/icons/courses.svg" alt="" width="21" height="21" align="absmiddle"> Courses & Summaries
 
 > [!NOTE]
 > Originally authored under the [Tan-Software](https://www.tansoftware.com) organisation, these courses are now rehosted here on my personal account, free, open and MIT-licensed.
@@ -222,13 +231,15 @@ I build tailored web apps, mobile apps and video games. Here is my toolbox:
 <tr>
 <td valign="top" width="50%">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> Mathematics for Machine Learning](https://github.com/tanguychenier/Mathematiques-pour-le-Machine-Learning)**<br>
+FR · **[Mathematics for Machine Learning](https://github.com/tanguychenier/Mathematiques-pour-le-Machine-Learning)**
+
 The maths behind ML, built from scratch.
 
 </td>
 <td valign="top" width="50%">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> Software Crafts&shy;manship](https://github.com/tanguychenier/Guide-de-Progression-vers-le-Software-Craftsmanship)**<br>
+FR · **[Software Crafts&shy;manship](https://github.com/tanguychenier/Guide-de-Progression-vers-le-Software-Craftsmanship)**
+
 A progression guide toward crafts&shy;manship.
 
 </td>
@@ -236,13 +247,15 @@ A progression guide toward crafts&shy;manship.
 <tr>
 <td valign="top" width="50%">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> Maths for Video Game Programming](https://github.com/tanguychenier/Mathematiques-pour-la-programmation-de-jeux-video)**<br>
+FR · **[Maths for Video Game Programming](https://github.com/tanguychenier/Mathematiques-pour-la-programmation-de-jeux-video)**
+
 Vectors, matrices, physics and rendering maths.
 
 </td>
 <td valign="top" width="50%">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> Domain Driven Design](https://github.com/tanguychenier/domain-driven-design)**<br>
+FR · **[Domain Driven Design](https://github.com/tanguychenier/domain-driven-design)**
+
 Modelling software around the business domain.
 
 </td>
@@ -250,13 +263,15 @@ Modelling software around the business domain.
 <tr>
 <td valign="top" width="50%">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> Hexagonal Architecture](https://github.com/tanguychenier/architecture-hexagonale)**<br>
+FR · **[Hexagonal Architecture](https://github.com/tanguychenier/architecture-hexagonale)**
+
 Ports and adapters: isolating the domain.
 
 </td>
 <td valign="top" width="50%">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> Git Best Practices](https://github.com/tanguychenier/bonnes-pratiques-git)**<br>
+FR · **[Git Best Practices](https://github.com/tanguychenier/bonnes-pratiques-git)**
+
 Clean history, branching, collaboration.
 
 </td>
@@ -264,13 +279,15 @@ Clean history, branching, collaboration.
 <tr>
 <td valign="top" width="50%">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> Clean Code](https://github.com/tanguychenier/clean-code)**<br>
+FR · **[Clean Code](https://github.com/tanguychenier/clean-code)**
+
 Readable, intention-revealing code.
 
 </td>
 <td valign="top" width="50%">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> How Compilers Work](https://github.com/tanguychenier/fonctionnement-compilateur)**<br>
+FR · **[How Compilers Work](https://github.com/tanguychenier/fonctionnement-compilateur)**
+
 From source code to a running program.
 
 </td>
@@ -278,7 +295,8 @@ From source code to a running program.
 <tr>
 <td valign="top" colspan="2">
 
-**[<img src="./assets/icons/fr.svg" alt="French" width="24" height="16" align="middle"> SOLID Principles](https://github.com/tanguychenier/les-principes-solid)**<br>
+FR · **[SOLID Principles](https://github.com/tanguychenier/les-principes-solid)**
+
 The five object-oriented design principles.
 
 </td>

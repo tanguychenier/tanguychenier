@@ -71,10 +71,10 @@ def bloc(videos, resumes, jeux):
 {r}
 
 </td>""")
-    return (f'{DEBUT}\n\n## <img src="./assets/icons/clapperboard.svg" alt="" width="21" height="21" align="middle"> Latest Videos\n\n'
+    return (f'{DEBUT}\n\n## <img src="./assets/icons/clapperboard.svg" alt="" width="21" height="21" align="absmiddle"> Latest Videos\n\n'
             "Live coding on [my channel](https://www.youtube.com/@tanguy_tec), "
             "one game per stream, written from an empty file.\n\n"
-            '<img src="./assets/icons/gamepad.svg" alt="" width="17" height="17" align="middle"> **All the games are playable in the browser on the website, '
+            '<img src="./assets/icons/gamepad.svg" alt="" width="17" height="17" align="absmiddle"> **All the games are playable in the browser on the website, '
             "https://tanguychenier.github.io/live-coding/**\n\n"
             "<table>\n<tr>\n" + "\n".join(cases) + "\n</tr>\n</table>\n\n" + FIN)
 
