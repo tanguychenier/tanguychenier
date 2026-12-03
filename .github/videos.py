@@ -8,7 +8,6 @@ une video sans resume affiche simplement son titre.
 """
 import json, os, re, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
-from html import escape
 
 CHAINE = "UCA0_E4hwxpnmqM-w6wwbTDw"
 CODE = "https://github.com/tanguychenier/live-coding"
@@ -54,35 +53,30 @@ def dernieres(brut):
 
 
 def bloc(videos, resumes, jeux):
-    cartes = []
-    for index, v in enumerate(videos):
-        titre = v["titre"]
-        url = f"https://www.youtube.com/watch?v={v['id']}"
-        miniature = f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg"
-        liens = f"[Source]({resumes.get(v['id']) or CODE})"
+    largeur = 100 // max(1, len(videos))
+    cases = []
+    for v in videos:
+        # LE TITRE, LA SOURCE ET LE JEU, rien d'autre : c'est la regle qu'il a
+        # posee. Les cartes portaient un resume pour l'une et rien pour l'autre.
+        # Le lien du jeu mene a la page du jeu lui-meme, pas a l'accueil du site.
+        r = f"[Source]({resumes.get(v['id']) or CODE})"
         if jeux.get(v["id"]):
-            liens += f" · [Play in the browser]({jeux[v['id']]})"
-        pleine_largeur = index == 0 or len(videos) == 2
-        taille_cellule = 'colspan="2"' if pleine_largeur else 'width="50%"'
-        largeur_image = "320" if pleine_largeur else "256"
-        cartes.append(f"""<td {taille_cellule} align="center" valign="top">
+            r += f" · [Play in the browser]({jeux[v['id']]})"
+        cases.append(f"""<td width="{largeur}%" valign="top">
 
-[<img src="{miniature}" alt="{escape(titre)}" width="{largeur_image}">]({url})
+[![{v['titre']}](https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg)](https://www.youtube.com/watch?v={v['id']})
 
-[**{titre}**]({url})<br>
-{liens}
+[**{v['titre']}**](https://www.youtube.com/watch?v={v['id']})
+
+{r}
 
 </td>""")
-    intro = (f"{DEBUT}\n\n## 🎬 Latest Videos\n\n"
-             "Live coding on [my channel](https://www.youtube.com/@tanguy_tec), "
-             "one game per stream, written from an empty file.\n\n"
-             "🎮 **All the games are playable in the browser on the website, "
-             "https://tanguychenier.github.io/live-coding/**\n\n")
-    lignes = [
-        "<tr>\n" + "\n".join(rangee) + "\n</tr>"
-        for rangee in (cartes[:1], cartes[1:]) if rangee
-    ]
-    return intro + '<table align="center">\n' + "\n".join(lignes) + f"\n</table>\n\n{FIN}"
+    return (f'{DEBUT}\n\n## <img src="./assets/icons/clapperboard.svg" alt="" width="21" height="21" align="middle"> Latest Videos\n\n'
+            "Live coding on [my channel](https://www.youtube.com/@tanguy_tec), "
+            "one game per stream, written from an empty file.\n\n"
+            '<img src="./assets/icons/gamepad.svg" alt="" width="17" height="17" align="middle"> **All the games are playable in the browser on the website, '
+            "https://tanguychenier.github.io/live-coding/**\n\n"
+            "<table>\n<tr>\n" + "\n".join(cases) + "\n</tr>\n</table>\n\n" + FIN)
 
 
 def main():
