@@ -8,6 +8,7 @@ une video sans resume affiche simplement son titre.
 """
 import json, os, re, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
+from html import escape
 
 CHAINE = "UCA0_E4hwxpnmqM-w6wwbTDw"
 CODE = "https://github.com/tanguychenier/live-coding"
@@ -53,8 +54,7 @@ def dernieres(brut):
 
 
 def bloc(videos, resumes, jeux):
-    largeur = 100 // max(1, len(videos))
-    cases = []
+    cartes = []
     for v in videos:
         # LE TITRE, LA SOURCE ET LE JEU, rien d'autre : c'est la regle qu'il a
         # posee. Les cartes portaient un resume pour l'une et rien pour l'autre.
@@ -62,21 +62,20 @@ def bloc(videos, resumes, jeux):
         r = f"[Source]({resumes.get(v['id']) or CODE})"
         if jeux.get(v["id"]):
             r += f" · [Play in the browser]({jeux[v['id']]})"
-        cases.append(f"""<td width="{largeur}%" valign="top">
+        titre = v["titre"]
+        url = f"https://www.youtube.com/watch?v={v['id']}"
+        miniature = f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg"
+        cartes.append(f"""### 🇬🇧 [{titre}]({url})
 
-[![{v['titre']}](https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg)](https://www.youtube.com/watch?v={v['id']})
+[<img src="{miniature}" alt="{escape(titre)}" width="216">]({url})
 
-🇬🇧 [**{v['titre']}**](https://www.youtube.com/watch?v={v['id']})
-
-{r}
-
-</td>""")
-    return (f"{DEBUT}\n\n## 🎬 Latest Videos\n\n"
+{r}""")
+    intro = (f"{DEBUT}\n\n## 🎬 Latest Videos\n\n"
             "Live coding on [my channel](https://www.youtube.com/@tanguy_tec), "
             "one game per stream, written from an empty file.\n\n"
             "🎮 **All the games are playable in the browser on the website, "
-            "https://tanguychenier.github.io/live-coding/**\n\n"
-            "<table>\n<tr>\n" + "\n".join(cases) + "\n</tr>\n</table>\n\n" + FIN)
+            "https://tanguychenier.github.io/live-coding/**\n\n")
+    return intro + "\n\n".join(cartes) + f"\n\n{FIN}"
 
 
 def main():
