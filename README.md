@@ -21,7 +21,7 @@
 
 <div align="center">
 
-[![Crown Crest: a coastal castle and the Tide Courier](./assets/crown-crest-banner.jpg)](https://x.com/ChenierTanguy)
+[![Crown Crest: a coastal castle and the Tide Courier](./assets/crown-crest-banner-rounded.svg)](https://x.com/ChenierTanguy)
 
 I'm developing **Crown Crest**, a medieval strategy game for Android and iOS, through Tansoftware.
 
